@@ -4135,8 +4135,8 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-nspopover"
-version = "4.0.0"
-source = "git+https://github.com/freethinkel/tauri-nspopover-plugin.git#efdd92922d337d350d59d8cf20c821e24ca16b48"
+version = "4.0.2"
+source = "git+https://github.com/freethinkel/tauri-nspopover-plugin.git#aa60951307289cb5c9f1d19e04e8a630e77dd01f"
 dependencies = [
  "cocoa 0.25.0",
  "objc",
